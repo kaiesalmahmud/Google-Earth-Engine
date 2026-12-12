@@ -1,14 +1,17 @@
+# Jupyter
+.ipynb_checkpoints/
 
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
 
-.ipynb_checkpoints/Creating Jute NDVI & EVI dataset-checkpoint.ipynb
-.ipynb_checkpoints/Filtering and Exporting Sentinel NDVI as GeoTiff-checkpoint.ipynb
-.ipynb_checkpoints/Map of specific location-checkpoint.ipynb
-.ipynb_checkpoints/Map of specific location-checkpoint.ipynb
-.ipynb_checkpoints/NDVI of drawn feature-checkpoint.ipynb
-.ipynb_checkpoints/Map of specific location-checkpoint.ipynb
-.ipynb_checkpoints/Visualizing and Extracting NDVI as GeoTiff-checkpoint.ipynb
-.ipynb_checkpoints/Map of specific location-checkpoint.ipynb
-.ipynb_checkpoints/Visualizing and Extracting NDVI as GeoTiff-checkpoint.ipynb
-.ipynb_checkpoints/Map of specific location-checkpoint.ipynb
-.ipynb_checkpoints/Visualizing and Extracting NDVI as GeoTiff-checkpoint.ipynb
-.ipynb_checkpoints/Land clusters (2km)-checkpoint.ipynb
+# Earth Engine exports / local scratch
+*.tif
+*.tiff
+
+# OS
+.DS_Store
+Thumbs.db
