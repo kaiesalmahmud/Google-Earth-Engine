@@ -1,0 +1,7 @@
+earthengine-api
+geemap
+geojson
+ipyleaflet
+pandas
+requests
+jupyter
